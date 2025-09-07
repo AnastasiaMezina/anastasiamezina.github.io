@@ -2,15 +2,79 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Моё портфолио</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё Портфолио</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007acc;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+        }
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        ul.projects {
+            list-style: none;
+            padding: 0;
+        }
+        ul.projects li {
+            background-color: white;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #222;
+            color: white;
+        }
+        a {
+            color: #007acc;
+            text-decoration: none;
+        }
+    </style>
 </head>
 <body>
-    <h1>Привет! Я — [Твоё имя]</h1>
-    <p>Добро пожаловать в моё портфолио!</p>
-    <ul>
-        <li>Проект 1</li>
-        <li>Проект 2</li>
-        <li>Проект 3</li>
-    </ul>
+    <header>
+        <h1>Привет! Я — [Твоё имя]</h1>
+        <p>Добро пожаловать в моё портфолио</p>
+    </header>
+    <main>
+        <section>
+            <h2>Мои проекты</h2>
+            <ul class="projects">
+                <li><strong>Проект 1:</strong> <a href="#">Ссылка на проект</a></li>
+                <li><strong>Проект 2:</strong> <a href="#">Ссылка на проект</a></li>
+                <li><strong>Проект 3:</strong> <a href="#">Ссылка на проект</a></li>
+            </ul>
+        </section>
+        <section>
+            <h2>Контакты</h2>
+            <p>Email: <a href="mailto:example@email.com">example@email.com</a></p>
+            <p>Telegram: <a href="https://t.me/username">@username</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/username">Мой профиль</a></p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 [Твоё имя]. Все права защищены.
+    </footer>
 </body>
 </html>
